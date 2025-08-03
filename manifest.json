@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Rp Jalali",
+  "version": "0.0.1",
+  "description": "Replace [rpj] with Jalali date",
+  "icons": {
+    "128": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["jalaali.min.js", "main.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
